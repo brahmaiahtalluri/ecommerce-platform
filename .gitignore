@@ -1,0 +1,15 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+.env
+
+# Java/Spring Boot
+backend/target/
+backend/.mvn/
+*.class
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.DS_Store
